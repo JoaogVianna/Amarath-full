@@ -1,0 +1,258 @@
+.container {
+  background-color: #558934;
+  color: #fff;
+  min-height: 1093px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.titulo {
+  font-family: 'Daydream', sans-serif;
+  font-size: 72px;
+  color: #fff;
+  text-shadow: 3px 3px #501616ff;
+  margin-bottom: 60px;
+  animation: brilho 1.8s ease-in-out infinite alternate;
+}
+
+/* ===== EFEITO NEON RETRÔ ===== */
+@keyframes brilho {
+  from {
+    text-shadow: 3px 3px #501616ff, 0 0 8px #ffffff80, 0 0 18px #ffffff70;
+  }
+  to {
+    text-shadow: 3px 3px #501616ff, 0 0 20px #fff8, 0 0 30px #ffffff90;
+  }
+}
+
+/* ===== LAYOUT PRINCIPAL ===== */
+.layout {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* ===== GRID DOS MEMBROS ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-items: center;
+  align-items: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.foto {
+  width: 199px;
+  height: 199px;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border: 4px solid #501616ff;
+  transition: transform 0.3s ease;
+}
+
+.foto:hover {
+  transform: scale(1.03);
+}
+
+/* ===== OVERLAY ===== */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: column;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  font-family: 'Minecraftia', monospace;
+  padding-bottom: 15px;
+}
+
+.foto:hover .overlay {
+  opacity: 1;
+}
+
+/* ===== ÍCONES ===== */
+.icones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.icones a {
+  opacity: 0;
+  transform: translateY(50px);
+  color: #dfcb96ff;
+  font-size: 22px;
+  text-decoration: none;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.foto:hover .icones a:hover {
+  transform: scale(1.3);
+  color: #93ff7d;
+}
+
+/* ===== ANIMAÇÃO CASCATA ===== */
+@keyframes cascata {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.foto:hover .icones a:nth-child(1) {
+  animation: cascata 0.3s ease forwards 0.1s;
+}
+.foto:hover .icones a:nth-child(2) {
+  animation: cascata 0.3s ease forwards 0.3s;
+}
+.foto:hover .icones a:nth-child(3) {
+  animation: cascata 0.3s ease forwards 0.5s;
+}
+
+.nome {
+  margin-top: 10px;
+  font-family: 'Minecraftia', monospace;
+  font-size: 14px;
+  color: #501616ff;
+  font-weight: bold;
+}
+
+.funcao {
+  font-family: 'Minecraftia', monospace;
+  font-size: 14px;
+  color: #501616ff;
+  opacity: 0.8;
+}
+
+
+.m1 { background-image: url('/imagens/membros/MATH.jpeg'); }
+.m2 { background-image: url('/imagens/membros/CATALDINHO.jpeg'); }
+.m3 { background-image: url('/imagens/membros/joao.jpeg'); }
+.m4 { background-image: url('/imagens/membros/lohan.jpeg'); }
+.m5 { background-image: url('/imagens/membros/michell.jpeg'); }
+.m6 { background-image: url('/imagens/membros/LUIZA.jpeg'); }
+
+
+.cardBege {
+  width: 300px;
+  background-color: #e8d1b0;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 5px 5px 0 #501616ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fotoContato {
+  width: 220px;
+  height: 220px;
+  background-image: url("/imagens/membros/michell.jpeg"); 
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  border: 4px solid #501616ff;
+  margin-bottom: 20px;
+}
+
+.contato {
+  width: 100%;
+  background-color: #a33c2e;
+  border-radius: 8px;
+  color: #fff;
+  padding: 15px;
+  font-family: 'Minecraftia', monospace;
+  text-align: left;
+  position: relative;
+}
+
+
+.contato::before,
+.contato::after {
+  content: "★";
+  position: absolute;
+  color: #fff;
+  font-size: 18px;
+}
+
+.contato::before {
+  top: 10px;
+  left: 10px;
+}
+
+.contato::after {
+  bottom: 10px;
+  right: 10px;
+}
+
+.contato h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.contato p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cardBege {
+    width: 90%;
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding: 40px 10px;
+  }
+  .titulo {
+    font-size: 42px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .foto {
+    width: 180px;
+    height: 180px;
+  }
+}

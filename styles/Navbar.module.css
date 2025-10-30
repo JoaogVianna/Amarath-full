@@ -1,0 +1,110 @@
+.header {
+  background-color: #bababa;
+  width: 100%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  font-family: "Minecraftia", monospace;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* alinha tudo à esquerda */
+  gap: 1.5rem;
+}
+
+/* --- BLOCO ESQUERDO: três pontos + logo + divisor --- */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.menuBtn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #2b2b2b;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+  padding: 0;
+  margin-right: 4px;
+}
+
+.menuBtn:hover {
+  color: #1a4d1a;
+}
+
+.logo img {
+  width: 110px;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+.divider {
+  width: 1.5px;
+  height: 32px;
+  background-color: #000;
+  opacity: 0.4;
+  margin-left: 10px;
+}
+
+/* --- LINKS DE NAVEGAÇÃO --- */
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-left: 1rem; /* espaço entre a barra e os links */
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  color: #2b2b2b;
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.menuText {
+  font-family: "Minecraftia", monospace;
+  font-size: 0.8rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdownContent {
+  display: none;
+  position: absolute;
+  background-color: #e3e3e3;
+  min-width: 140px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdownContent a {
+  display: block;
+  color: #000;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  font-size: 0.7rem;
+}
+
+.dropdownContent a:hover {
+  background-color: #d6d6d6;
+}
+
+.dropdown:hover .dropdownContent {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  color: #1a4d1a;
+}

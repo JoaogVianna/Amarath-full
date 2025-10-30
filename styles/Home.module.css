@@ -1,0 +1,44 @@
+.hero {
+  background: url('/imagens/fundo.png');
+  /* background-size: cover; */
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 8rem 4rem 0 6rem; 
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 2rem;
+}
+
+.hero h1 {
+  font-family: "Daydream", cursive;
+  font-size: 90px;
+  color: #eaf2e2ff;
+  margin: 0;
+  letter-spacing: 5px;
+  text-shadow: 3px 3px 0 #000000;
+}
+
+.hero p {
+  font-family: "Daydream", monospace;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  font-weight: bold;
+  max-width: 500px;
+  text-align: left;
+  margin-top: 80px;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
